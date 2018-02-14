@@ -34,6 +34,10 @@ Computer music books:
 
 [F. Richard Moore, Elements of Computer Music](https://www.amazon.com/Elements-Computer-Music-Richard-Moore/dp/0132525526) (old but good)
 
+[Alex McLean and Roger Dean, eds., Oxford Handbook of Algorithmic Composition](https://www.amazon.com/Oxford-Handbook-Algorithmic-Music-Handbooks/dp/0190226994)
+
+[David Cope, The Algorithmic Composer](https://www.amazon.com/Algorithmic-Composer-Computer-Music-Digital/dp/0895794543)
+
 Theory books:
 
 [Gareth Loy, Musimathics, Vol 1.](https://www.amazon.com/Musimathics-1-Mathematical-Foundations-Music/dp/0262122820)
@@ -41,7 +45,6 @@ Theory books:
 [Gareth Loy, Musimathics, Vol 2.](https://www.amazon.com/Musimathics-Mathematical-Foundations-Music-2/dp/0262122855)
 
 [Dmitri Tymoczko, A Geometry of Music: Harmony and Counterpoint in the Extended Common Practice](https://www.amazon.com/dp/0195336674/)
-
 
 
 
