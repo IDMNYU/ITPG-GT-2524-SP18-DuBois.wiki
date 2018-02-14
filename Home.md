@@ -22,6 +22,8 @@ Take a look at the [[Syllabus]].
 
 **Things to read:**
 
+Computer music books:
+
 [Curtis Roads, Computer Music Tutorial](https://www.amazon.com/Computer-Music-Tutorial-MIT-Press/dp/0262680823)
 
 [Curtis Roads, Microsound](https://www.amazon.com/Microsound-MIT-Press-Curtis-Roads/dp/0262681544)
@@ -30,7 +32,9 @@ Take a look at the [[Syllabus]].
 
 [Perry Cook, Real Sound Synthesis for Interactive Applications](https://www.amazon.com/Real-Sound-Synthesis-Interactive-Applications/dp/1568811683)
 
-[F. Richard Moore, Elements of Computer Music](https://www.amazon.com/Elements-Computer-Music-Richard-Moore/dp/0132525526)
+[F. Richard Moore, Elements of Computer Music](https://www.amazon.com/Elements-Computer-Music-Richard-Moore/dp/0132525526) (old but good)
+
+Theory books:
 
 [Gareth Loy, Musimathics, Vol 1.](https://www.amazon.com/Musimathics-1-Mathematical-Foundations-Music/dp/0262122820)
 
